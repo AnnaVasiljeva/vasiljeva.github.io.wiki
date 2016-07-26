@@ -1,0 +1,1 @@
+![](https://www.goodfon.ru/download/veneciya-gorod-fon/1280x1024)
